@@ -1,0 +1,13 @@
+# 依赖
+node_modules/
+
+# 构建输出
+dist/
+dist-*/
+
+# 其他常见忽略
+.DS_Store
+*.log
+.env
+.vscode/
+.idea/
